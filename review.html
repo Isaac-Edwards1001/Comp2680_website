@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Leave us a Review!</title>
+
+<style>
+
+body {
+    background-color: #f8f5ef;
+    font-family: Arial;
+}
+
+form {
+    margin: 20px auto;
+}
+
+.rating input {
+    display: none;
+}
+
+input {
+    width: 290px;
+    padding: 8px;
+    border: 1px solid #ccc;
+}
+
+.rating {
+    display: flex;
+    justify-content: center;
+}
+
+.review {
+    display: flex;
+    justify-content: center;
+}
+
+.rating label {
+    font-size: 40px;
+    color: lightgray;
+    cursor: pointer;
+}
+
+.rating label:hover,
+.rating label:hover ~ label {
+    color: gold;
+}
+
+.rating input:checked ~ label {
+    color: gold;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+	width: 300px;
+	margin: 0 auto;
+}
+
+textarea {
+    width: 290px;
+    height: 150px;
+    padding: 8px;
+    font-family: Arial;
+    font-size: 14px;
+}
+
+button {
+    background-color: gray;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 300px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+</style>
+</head>
+
+<body>
+
+<h2 class = "review">Leave us a Review!<br></h2>
+<p class = "review">We Value Feedback</p>
+
+
+
+<h3 class = "review">Rate your experience</h3>
+
+
+
+<form>
+
+	<div class="rating">
+    <input type="radio" name="rating" id="star5" value="5">
+    <label for="star5">★</label>
+
+    <input type="radio" name="rating" id="star4" value="4">
+    <label for="star4">★</label>
+
+    <input type="radio" name="rating" id="star3" value="3">
+    <label for="star3">★</label>
+
+    <input type="radio" name="rating" id="star2" value="2">
+    <label for="star2">★</label>
+
+    <input type="radio" name="rating" id="star1" value="1">
+    <label for="star1">★</label>
+	</div>
+	
+	<div class = "container">
+	<label id = "name">Your Name</label>
+	<input id = "display" name = "yourName" type = "text" placeholder = "First and last name"></input>
+	<br>
+	</div>
+
+	<div class = "container">
+	<label id = "name">Your Email</label>
+	<input id = "display" name = "yourEmail" type = "text" placeholder = "Email"></input>
+	<br>
+	</div>
+
+	<div class = "container">
+	<label id = "name">Write Your Review</label>
+	<textarea id = "display" name = "custNumber" placeholder = "How was your experience..."></textarea>
+	<br>
+	</div>
+	
+	<div class = "container">
+	<button type="submit">Submit</button>
+	</div>
+</form>
+
+</body>
+
+
+
+
+
+
+
+
+
+
+</html>
