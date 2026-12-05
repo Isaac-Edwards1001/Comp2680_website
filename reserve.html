@@ -1,1 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
 
+<title>Reserve a Table</title>
+
+<style>
+
+h1 {
+	text-align: center;
+}
+
+
+.container {
+    display: flex;
+    flex-direction: column;
+	width: 300px;
+	margin: 0 auto;
+}
+
+#display {
+	height: 50px;
+}
+
+#name {
+	margin: 0 auto;
+	font-size: 1.35em;
+}
+
+#submit {
+    display: flex;
+    flex-direction: column;
+	width: 70px;
+	height: 25px;
+	margin: 0 auto;
+}
+
+
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Reserve a Table</h1>
+
+<form>
+	<div class = "container">
+	<label id = "name">Name</label>
+	<input id = "display" name = "custName" type = "text" placeholder = "First and last name"></input>
+	<br>
+	</div>
+
+	<div class = "container">
+	<label id = "name">Email</label>
+	<input id = "display" name = "custEmail" type = "text" placeholder = "Email"></input>
+	<br>
+	</div>
+
+	<div class = "container">
+	<label id = "name">Phone Number</label>
+	<input id = "display" name = "custNumber" type = "text" placeholder = "Phone Number"></input>
+	<br>
+	</div>
+
+	<div class = "container">
+	<label id = "name">Date</label>
+	<input id = "display" name = "custDate" type = "date"></input>
+	<br>
+	</div>
+
+	<div class = "container">
+	<label id = "name">Time</label>
+	<input id = "display" name = "custTime" type = "time"></input>
+	<br>
+	</div>
+
+	<div class = "container">
+	<label id = "name">Number of Guests</label>
+	<input id = "display" name = "custGuests" type = "number" placeholder = "Amount of Guests"></input>
+	<br>
+	</div>
+	
+	<button id = "submit" type = "submit">Confirm</button>
+</form>
+
+
+</body>
+
+
+</html>
