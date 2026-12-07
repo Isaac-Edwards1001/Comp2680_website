@@ -26,6 +26,7 @@ input {
 
 .rating {
     display: flex;
+	flex-direction: row-reverse;
     justify-content: center;
 }
 
@@ -90,47 +91,88 @@ button {
 
 
 
-<form>
+<form id = "reviewForm">
 
 	<div class="rating">
-    <input type="radio" name="rating" id="star5" value="5">
-    <label for="star5">★</label>
+		<input type="radio" name="rating" id="star1" value="1">
+		<label for="star1">★</label>
 
-    <input type="radio" name="rating" id="star4" value="4">
-    <label for="star4">★</label>
+		<input type="radio" name="rating" id="star2" value="2">
+		<label for="star2">★</label>
 
-    <input type="radio" name="rating" id="star3" value="3">
-    <label for="star3">★</label>
+		<input type="radio" name="rating" id="star3" value="3">
+		<label for="star3">★</label>
 
-    <input type="radio" name="rating" id="star2" value="2">
-    <label for="star2">★</label>
+		<input type="radio" name="rating" id="star4" value="4">
+		<label for="star4">★</label>
 
-    <input type="radio" name="rating" id="star1" value="1">
-    <label for="star1">★</label>
+		<input type="radio" name="rating" id="star5" value="5">
+		<label for="star5">★</label>
 	</div>
 	
 	<div class = "container">
-	<label id = "name">Your Name</label>
-	<input id = "display" name = "yourName" type = "text" placeholder = "First and last name"></input>
-	<br>
+		<label id = "name">Your Name</label>
+		<input id = "displayName" name = "yourName" type = "text" placeholder = "First and last name"></input>
+		<br>
 	</div>
 
 	<div class = "container">
-	<label id = "name">Your Email</label>
-	<input id = "display" name = "yourEmail" type = "text" placeholder = "Email"></input>
-	<br>
+		<label id = "name">Your Email</label>
+		<input id = "displayEmail" name = "yourEmail" type = "text" placeholder = "Email"></input>
+		<br>
 	</div>
 
 	<div class = "container">
-	<label id = "name">Write Your Review</label>
-	<textarea id = "display" name = "custNumber" placeholder = "How was your experience..."></textarea>
-	<br>
+		<label id = "name">Write Your Review</label>
+		<textarea id = "displayReview" name = "custNumber" placeholder = "How was your experience..."></textarea>
+		<br>
 	</div>
 	
 	<div class = "container">
-	<button type="submit">Submit</button>
+		<button type="submit">Submit</button>
 	</div>
 </form>
+
+
+
+<script>
+document.getElementById("reviewForm").addEventListener("submit", function(event)
+{
+	let name = document.getElementById("displayName").value.trim();
+	let email = document.getElementById("displayEmail").value.trim();
+	let review = document.getElementById("displayReview").value.trim();
+	let rating = document.querySelector('input[name = "rating"]:checked');
+	
+	if (name === "")
+	{
+		alert("Please enter your name");
+		return;
+	}
+	
+	if (email === "")
+	{
+		alert("Please enter your email");
+		return;
+	}
+	
+	if (review === "")
+	{
+		alert("Please write a review");
+		return;
+	}
+	
+	if (!rating)
+	{
+		alert("Please select a star rating");
+		return;
+	}
+	
+	alert("Thank you for submitting your review!");
+	
+});
+
+
+</script>
 
 </body>
 
